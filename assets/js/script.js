@@ -230,3 +230,33 @@ const toggleItem = item => {
     item.classList.toggle('faq-open');
     content.style.maxHeight = item.classList.contains('faq-open') ? content.scrollHeight + 'px' : '0';
 };
+
+// --- Hero Slider ---
+const heroSlider = document.querySelector('.hero__slider');
+if (heroSlider) {
+    const slides = document.querySelectorAll('.hero__slide');
+    const prevBtn = document.getElementById('hero-prev');
+    const nextBtn = document.getElementById('hero-next');
+    let currentSlide = 0;
+    const slideCount = slides.length;
+
+    const showSlide = (n) => {
+        heroSlider.style.transform = `translateX(-${n * 100}%)`;
+    };
+
+    const nextSlide = () => {
+        currentSlide = (currentSlide + 1) % slideCount;
+        showSlide(currentSlide);
+    };
+
+    const prevSlide = () => {
+        currentSlide = (currentSlide - 1 + slideCount) % slideCount;
+        showSlide(currentSlide);
+    };
+
+    nextBtn.addEventListener('click', nextSlide);
+    prevBtn.addEventListener('click', prevSlide);
+
+    // Auto-play
+    setInterval(nextSlide, 5000); // Change slide every 5 seconds
+}
