@@ -195,6 +195,41 @@ img { max-width: 100%; height: auto; }
 .dark-theme .dark-mode-toggle .fa-sun { display: block; }
 .dark-theme .dark-mode-toggle .fa-moon { display: none; }
 
+/* Language Switcher */
+.lang-switcher {
+    position: relative;
+}
+
+.lang-switcher__button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    color: var(--text-color);
+    font-weight: var(--font-medium);
+}
+
+.lang-switcher__button:hover {
+    color: var(--primary-color);
+}
+
+.lang-switcher__dropdown {
+    position: absolute;
+    top: 150%;
+    right: 0;
+    background-color: var(--container-color);
+    box-shadow: var(--shadow);
+    border-radius: .5rem;
+    padding: .5rem;
+    display: flex;
+    flex-direction: column;
+    gap: .25rem;
+    opacity: 0;
+    visibility: hidden;
+    transition: var(--transition);
+}
 /*=============== BUTTONS ===============*/
 .button {
     display: inline-block;
@@ -903,6 +938,11 @@ img { max-width: 100%; height: auto; }
     object-fit: cover;
     border-radius: .75rem;
     margin-bottom: 2rem;
+}
+.lang-switcher__dropdown.show {
+    opacity: 1;
+    visibility: visible;
+    top: 120%;
 }
 /*=============== BREAKPOINTS ===============*/
 /* For large devices */

@@ -260,3 +260,20 @@ if (heroSlider) {
     // Auto-play
     setInterval(nextSlide, 5000); // Change slide every 5 seconds
 }
+
+// --- Language Switcher ---
+const langSwitcherButton = document.querySelector('.lang-switcher__button');
+const langSwitcherDropdown = document.querySelector('.lang-switcher__dropdown');
+
+if (langSwitcherButton) {
+    langSwitcherButton.addEventListener('click', (e) => {
+        e.stopPropagation();
+        langSwitcherDropdown.classList.toggle('show');
+    });
+
+    document.addEventListener('click', (e) => {
+        if (langSwitcherDropdown.classList.contains('show') && !langSwitcherButton.contains(e.target)) {
+            langSwitcherDropdown.classList.remove('show');
+        }
+    });
+}
