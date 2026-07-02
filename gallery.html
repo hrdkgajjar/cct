@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View the photo gallery of Chintan Charitable Trust's activities, including events, healthcare camps, education drives, and volunteer work.">
+    <meta name="keywords" content="NGO gallery, charity photos, Chintan Charitable Trust events, social work images">
+    
+    <title>Gallery | Chintan Charitable Trust</title>
+
+    <link rel="canonical" href="https://example.com/gallery.html">
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="loader"></div>
+
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">Chintan Trust</a>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="about.html" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="activities.html" class="nav__link">Activities</a></li>
+                    <li class="nav__item"><a href="gallery.html" class="nav__link active-link">Gallery</a></li>
+                    <li class="nav__item"><a href="contact.html" class="nav__link">Contact</a></li>
+                    <li class="nav__item"><a href="donate.html" class="nav__link button button--nav">Donate</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close"><i class="fas fa-times"></i></div>
+            </div>
+            <div class="nav__actions">
+                <div class="dark-mode-toggle" id="theme-button">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </div>
+                <div class="nav__toggle" id="nav-toggle"><i class="fas fa-bars"></i></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-header__title" data-reveal>Moments of Impact</h1>
+                <p class="page-header__subtitle" data-reveal>A glimpse into our journey of service and the lives we've touched.</p>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="section gallery-page">
+            <div class="container">
+                <div class="gallery__filter" data-reveal>
+                    <button class="gallery__filter-btn active" data-filter="all">All</button>
+                    <button class="gallery__filter-btn" data-filter="education">Education</button>
+                    <button class="gallery__filter-btn" data-filter="healthcare">Healthcare</button>
+                    <button class="gallery__filter-btn" data-filter="environment">Environment</button>
+                    <button class="gallery__filter-btn" data-filter="community">Community</button>
+                </div>
+
+                <div class="gallery__container grid" data-reveal>
+                    <!-- Placeholder Images -->
+                    <div class="gallery__item" data-category="education">
+                        <img src="assets/images/gallery/education1.jpg" alt="School kit distribution event">
+                        <div class="gallery__overlay"><span>School Kit Distribution</span></div>
+                    </div>
+                    <div class="gallery__item" data-category="healthcare">
+                        <img src="assets/images/gallery/healthcare1.jpg" alt="Medical check-up camp">
+                        <div class="gallery__overlay"><span>Medical Check-up Camp</span></div>
+                    </div>
+                    <div class="gallery__item" data-category="environment">
+                        <img src="assets/images/gallery/plantation1.jpg" alt="Tree plantation drive">
+                        <div class="gallery__overlay"><span>Tree Plantation Drive</span></div>
+                    </div>
+                    <div class="gallery__item" data-category="community">
+                        <img src="assets/images/gallery/volunteer1.jpg" alt="Volunteers distributing food">
+                        <div class="gallery__overlay"><span>Food Distribution</span></div>
+                    </div>
+                    <div class="gallery__item" data-category="education">
+                        <img src="https://via.placeholder.com/400x300.png/0052cc/ffffff?text=Education+2" alt="Digital literacy class">
+                        <div class="gallery__overlay"><span>Digital Literacy Class</span></div>
+                    </div>
+                    <div class="gallery__item" data-category="healthcare">
+                        <img src="https://via.placeholder.com/400x300.png/00875a/ffffff?text=Healthcare+2" alt="Blood donation camp">
+                        <div class="gallery__overlay"><span>Blood Donation Camp</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox -->
+        <div class="lightbox" id="lightbox">
+            <div class="lightbox__content">
+                <span class="lightbox__close">&times;</span>
+                <img class="lightbox__image" src="" alt="Lightbox image">
+                <p class="lightbox__caption"></p>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <!-- Footer content is the same as index.html -->
+    </footer>
+
+    <a href="#" class="back-to-top" id="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+    <script src="assets/js/script.js"></script>
+
+</body>
+</html>

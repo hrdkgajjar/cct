@@ -1,0 +1,38 @@
+/
+|-- assets/
+|   |-- css/
+|   |   |-- style.css
+|   |-- js/
+|   |   |-- script.js
+|   |-- images/
+|   |   |-- hero-illustration.svg
+|   |   |-- logo.png
+|   |   |-- favicon.ico
+|   |   |-- gallery/
+|   |   |   |-- event1.jpg
+|   |   |   |-- healthcare1.jpg
+|   |   |   |-- education1.jpg
+|   |   |   |-- plantation1.jpg
+|   |   |   |-- volunteer1.jpg
+|   |   |-- president.jpg
+|-- index.html
+|-- about.html
+|-- mission-vision.html
+|-- activities.html
+|-- projects.html
+|-- education.html
+|-- healthcare.html
+|-- environment.html
+|-- volunteer.html
+|-- membership.html
+|-- donate.html
+|-- gallery.html
+|-- news.html
+|-- events.html
+|-- faq.html
+|-- contact.html
+|-- privacy-policy.html
+|-- terms.html
+|-- 404.html
+|-- robots.txt
+|-- sitemap.xml

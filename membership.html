@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Become a member of Chintan Charitable Trust and be a part of our mission. Learn about the benefits and responsibilities of membership.">
+    <meta name="keywords" content="NGO membership, join a charity, Chintan Charitable Trust member">
+    
+    <title>Membership | Chintan Charitable Trust</title>
+
+    <link rel="canonical" href="https://example.com/membership.html">
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="loader"></div>
+
+    <header class="header" id="header">
+        <!-- Header content is the same as other pages -->
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-header__title" data-reveal>Become a Member</h1>
+                <p class="page-header__subtitle" data-reveal>Join our family and play a formal role in shaping the future of our trust and the communities we serve.</p>
+            </div>
+        </section>
+
+        <!-- Membership Benefits Section -->
+        <section class="section">
+            <div class="container" data-reveal>
+                <h2 class="section__title">Why Become a Member?</h2>
+                <div class="text-content-page" style="max-width: 800px; margin: auto; text-align: center;">
+                    <p>Becoming a member of Chintan Charitable Trust is a way to formalize your commitment to our cause. As a member, you will be an integral part of our community, with opportunities to contribute to our strategy, participate in exclusive events, and receive regular, in-depth updates on our impact.</p>
+                    <ul>
+                        <li>Receive exclusive newsletters and annual reports.</li>
+                        <li>Get invitations to special events and member meetings.</li>
+                        <li>Have the opportunity to participate in the planning of new projects.</li>
+                        <li>Connect with a network of like-minded individuals.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Membership Form Section -->
+        <section class="section contact-page">
+            <div class="container" data-reveal>
+                <h2 class="section__title">Membership Registration Form</h2>
+                <div class="contact-page__form" style="max-width: 800px; margin: auto;">
+                    <form id="membershipForm" class="form">
+                        <div class="form__group">
+                            <input type="text" id="name" name="name" class="form__input" placeholder=" " required>
+                            <label for="name" class="form__label">Full Name</label>
+                        </div>
+                        <div class="form__group">
+                            <input type="email" id="email" name="email" class="form__input" placeholder=" " required>
+                            <label for="email" class="form__label">Email Address</label>
+                        </div>
+                        <div class="form__group">
+                            <input type="tel" id="phone" name="phone" class="form__input" placeholder=" " required>
+                            <label for="phone" class="form__label">Phone Number</label>
+                        </div>
+                        <div class="form__group">
+                            <textarea id="address" name="address" class="form__input" placeholder=" " rows="3" required></textarea>
+                            <label for="address" class="form__label">Full Address</label>
+                        </div>
+                         <div class="form__group">
+                            <textarea id="reason" name="reason" class="form__input" placeholder=" " rows="4" required></textarea>
+                            <label for="reason" class="form__label">Why do you want to become a member?</label>
+                        </div>
+                        <p style="font-size: var(--small-font-size); text-align: center; margin-bottom: 1.5rem;">
+                            By submitting this form, you agree to our terms and conditions. Our team will review your application and contact you shortly.
+                        </p>
+                        <div style="text-align: center;">
+                           <button type="submit" class="button">Submit Application</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <!-- Footer content is the same as index.html -->
+    </footer>
+
+    <a href="#" class="back-to-top" id="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+    <script src="assets/js/script.js"></script>
+    <script>
+        // Simple form validation for membership page
+        const membershipForm = document.getElementById('membershipForm');
+        if (membershipForm) {
+            membershipForm.addEventListener('submit', e => {
+                e.preventDefault();
+                alert('Thank you for your interest! Your application has been submitted. (This is a demo)');
+                membershipForm.reset();
+            });
+        }
+    </script>
+
+</body>
+</html>
